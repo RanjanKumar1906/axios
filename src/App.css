@@ -1,0 +1,63 @@
+.app-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.user-list {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+  display: grid;
+  gap: 16px;
+}
+
+.user-card {
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  padding: 16px;
+  background: #ffffff;
+}
+
+.user-card h4 {
+  margin: 0 0 8px;
+}
+
+.user-card p {
+  margin: 4px 0;
+  color: #4f4f4f;
+}
+
+.shimmer-card {
+  background: #2a2a2a;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.shimmer-line {
+  height: 12px;
+  background: linear-gradient(
+    90deg,
+    #2a2a2a 25%,
+    #3a3a3a 37%,
+    #2a2a2a 63%
+  );
+  background-size: 400% 100%;
+  animation: shimmer 1.4s infinite;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+.shimmer-title {
+  height: 16px;
+  width: 60%;
+}
+
+.shimmer-short {
+  width: 40%;
+}
+
+@keyframes shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
